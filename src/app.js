@@ -3,7 +3,7 @@ const express = require('express');
 const compression = require('compression');
 
 const helmet = require('helmet');
-
+console.log("adding");
 const httpStatus = require('http-status');
 const routes = require('./routes/v1');
 const morgan = require('./config/morgan');
